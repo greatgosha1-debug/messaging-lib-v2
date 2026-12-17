@@ -20,7 +20,9 @@ Optional adapters require Conan 2 and their respective client libraries:
 
     cmake -S . -B build
     cmake --build build --config Release
-    ctest --test-dir build -C Release --output-on-failure
+    cd build
+    ctest -C Release --output-on-failure
+    cd ..
 
 Run the example on Windows with a Visual Studio generator:
 
