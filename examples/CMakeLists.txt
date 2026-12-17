@@ -1,0 +1,2 @@
+add_executable(messaging_v2_example basic.cpp)
+target_link_libraries(messaging_v2_example PRIVATE messaging-lib-v2::messaging_lib_v2)
